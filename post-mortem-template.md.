@@ -1,0 +1,5 @@
+# Incident Post-Morten Template
+- Incident Summary: Date, duration, severity level, and affected services
+- Root Cause: Technical trigger and contributing system conditions
+- Resolution Steps: Actions taken to restore service and verify recovery
+- Action Items: Follow-up tickets, ownners, and due dates to preventrecurrence
