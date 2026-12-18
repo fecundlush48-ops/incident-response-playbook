@@ -1,0 +1,5 @@
+# Incident Severity Levels
+- SEV-1 (Critical): Production outage affecting all customers; response SLA 15 minutes
+- SEV-2 (High): Major feature degraded for a subset of users; response SLA 30 minutes
+- SEV-3 (Medium): Minor bug with available workaround; response SLA 4 business hours
+- SEV-4 (Low): Cosmetic issue or documentaytion error; scheduled in next sprint
